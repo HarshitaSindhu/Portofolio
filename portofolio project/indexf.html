@@ -1,0 +1,928 @@
+Okay, I will add the contact information into the provided HTML code.
+
+Here's the complete HTML code with the contact information integrated:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harshita Sindhu – Software Engineer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <style>
+    :root {
+      --bg: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 25%, #16213e 50%, #0f3460 75%, #533a7d 100%);
+      --surface: rgba(255, 255, 255, 0.05);
+      --surface-light: rgba(255, 255, 255, 0.1);
+      --text: #e2e8f0;
+      --text-light: #cbd5e1;
+      --accent: #00d4ff;
+      --accent-dark: #0ea5e9;
+      --accent-light: rgba(0, 212, 255, 0.1);
+      --accent-gradient: linear-gradient(135deg, #00d4ff 0%, #0ea5e9 50%, #8b5cf6 100%);
+      --shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+      --shadow-colored: 0 8px 32px rgba(0, 212, 255, 0.2);
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      --glow: 0 0 30px rgba(0, 212, 255, 0.4);
+      --border-gradient: linear-gradient(135deg, rgba(0, 212, 255, 0.3), rgba(139, 92, 246, 0.3));
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      background-attachment: fixed;
+      color: var(--text);
+      scroll-behavior: smooth;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        radial-gradient(circle at 20% 20%, rgba(0, 212, 255, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 60%, rgba(0, 212, 255, 0.05) 0%, transparent 50%);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    /* Header with enhanced animations */
+    header {
+      padding: 4rem 0 2rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(0, 212, 255, 0.05) 0%, transparent 70%);
+      animation: rotate 20s linear infinite;
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .profile-section {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .profile-img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--accent);
+      box-shadow: var(--shadow-colored), var(--glow);
+      transition: var(--transition);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .profile-img:hover {
+      transform: scale(1.05);
+      box-shadow: var(--shadow-colored), 0 0 40px rgba(0, 212, 255, 0.6);
+    }
+
+    h1 {
+      color: var(--text);
+      margin: 0;
+      font-size: 2.5rem;
+      font-weight: 700;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+      background: var(--accent-gradient);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      color: var(--text-light);
+      margin: 0;
+      font-weight: 400;
+    }
+
+    .objective {
+      background: var(--surface);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 1.5rem;
+      border-radius: 15px;
+      margin: 1.5rem 0;
+      color: var(--text);
+      max-width: 600px;
+      box-shadow: var(--shadow);
+    }
+
+    /* Enhanced Navigation */
+    nav {
+      margin-top: 2rem;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    nav a {
+      position: relative;
+      padding: 0.8rem 1.5rem;
+      border-radius: 50px;
+      background: var(--surface);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: var(--text);
+      transition: var(--transition);
+      overflow: hidden;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 500;
+    }
+
+    nav a::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: var(--accent-gradient);
+      transform: translateY(100%);
+      transition: var(--transition);
+      z-index: -1;
+    }
+
+    nav a:hover::before {
+      transform: translateY(0);
+    }
+
+    nav a:hover {
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-colored);
+      border-color: var(--accent);
+    }
+
+    /* Enhanced Sections */
+    .section {
+      background: var(--surface);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin: 3rem 0;
+      padding: 2.5rem;
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .section::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--accent-gradient);
+      transform: scaleX(0);
+      transition: var(--transition);
+    }
+
+    .section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .section.visible::before {
+      transform: scaleX(1);
+    }
+
+    .section h2 {
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+      font-size: 1.8rem;
+      font-weight: 600;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section h2::after {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--accent-gradient);
+    }
+
+    /* Skills with enhanced styling */
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .skill-category {
+      background: var(--surface-light);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 1.5rem;
+      border-radius: 15px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .skill-category::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: var(--accent-gradient);
+      transform: scaleX(0);
+      transition: var(--transition);
+    }
+
+    .skill-category:hover::before {
+      transform: scaleX(1);
+    }
+
+    .skill-category:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-colored);
+      border-color: rgba(0, 212, 255, 0.3);
+    }
+
+    .skill-category h3 {
+      color: var(--accent);
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .skill-tag {
+      background: var(--accent-gradient);
+      color: white;
+      padding: 0.4rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: var(--transition);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .skill-tag:hover {
+      transform: scale(1.05);
+      box-shadow: var(--shadow-colored);
+    }
+
+    /* Projects with enhanced cards */
+    .projects-grid {
+      display: grid;
+      gap: 2rem;
+      margin-top: 1rem;
+    }
+
+    .project-card {
+      background: var(--surface-light);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--accent-gradient);
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-colored);
+      border-color: rgba(0, 212, 255, 0.3);
+    }
+
+    .project-card h3 {
+      color: var(--accent);
+      margin-bottom: 1rem;
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    .project-card p {
+      color: var(--text-light);
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .tech-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .tech-tag {
+      background: var(--accent-light);
+      color: var(--accent);
+      padding: 0.3rem 0.8rem;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      border: 1px solid rgba(0, 212, 255, 0.2);
+      backdrop-filter: blur(5px);
+    }
+
+    .project-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--accent-gradient);
+      color: white;
+      padding: 0.7rem 1.2rem;
+      border-radius: 25px;
+      margin-right: 1rem;
+      transition: var(--transition);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .project-links a:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-colored);
+    }
+
+    /* Experience & Education */
+    .timeline-item {
+      background: var(--surface-light);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 1.5rem;
+      border-radius: 15px;
+      margin-bottom: 1.5rem;
+      border-left: 4px solid var(--accent);
+      transition: var(--transition);
+    }
+
+    .timeline-item:hover {
+      transform: translateX(10px);
+      box-shadow: var(--shadow-colored);
+      border-left-color: var(--accent);
+    }
+
+    .timeline-item h3 {
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    .timeline-item .company {
+      color: var(--text-light);
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .timeline-item .duration {
+      color: var(--text-light);
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+      opacity: 0.8;
+    }
+
+    .timeline-item p {
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    /* Certifications */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .cert-card {
+      background: linear-gradient(135deg, var(--accent-light), rgba(102, 126, 234, 0.05));
+      padding: 1.5rem;
+      border-radius: 15px;
+      border: 1px solid rgba(102, 126, 234, 0.2);
+      transition: var(--transition);
+      text-align: center;
+    }
+
+    .cert-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+      border-color: var(--accent);
+    }
+
+    .cert-card i {
+      font-size: 2rem;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+
+    .cert-card h4 {
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    .cert-card p {
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    /* Contact section */
+    .contact-info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .contact-card {
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: var(--surface);
+      padding: 2rem;
+      border-radius: 15px;
+      text-align: center;
+      transition: var(--transition);
+      box-shadow: var(--shadow);
+    }
+
+    .contact-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(102, 126, 234, 0.3);
+    }
+
+    .contact-card i {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .contact-card h4 {
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    .contact-card a {
+      color: var(--surface);
+      opacity: 0.9;
+      transition: var(--transition);
+    }
+
+    .contact-card a:hover {
+      opacity: 1;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 3rem 0;
+      color: var(--text-light);
+      background: var(--surface);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin-top: 3rem;
+      border-radius: 20px;
+    }
+
+    /* Back to top button */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: var(--accent-gradient);
+      color: white;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-colored);
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transition: var(--transition);
+      z-index: 1000;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .back-to-top:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(0, 212, 255, 0.4);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 1rem;
+      }
+      
+      h1 {
+        font-size: 2rem;
+      }
+      
+      .section {
+        padding: 1.5rem;
+      }
+      
+      .skills-container {
+        grid-template-columns: 1fr;
+      }
+      
+      .contact-info {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="profile-section">
+        <img src="https://via.placeholder.com/160x160/667eea/ffffff?text=HS" alt="Harshita Sindhu" class="profile-img">
+        <h1>Harshita Sindhu</h1>
+        <p class="subtitle">Aspiring Software Engineer</p>
+        <div class="objective">
+          <p><i class="fas fa-quote-left"></i> Aspiring Software Engineer with strong skills in Java, Data Structures, and backend development. Passionate about solving real-world problems and building scalable systems through hands-on experience. <i class="fas fa-quote-right"></i></p>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#skills"><i class="fas fa-code"></i> Skills</a></li>
+            <li><a href="#projects"><i class="fas fa-laptop-code"></i> Projects</a></li>
+            <li><a href="#experience"><i class="fas fa-briefcase"></i> Experience</a></li>
+            <li><a href="#education"><i class="fas fa-graduation-cap"></i> Education</a></li>
+            <li><a href="#certifications"><i class="fas fa-certificate"></i> Certifications</a></li>
+            <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="skills" class="section">
+        <h2><i class="fas fa-code"></i> Technical Skills</h2>
+        <div class="skills-container">
+          <div class="skill-category">
+            <h3>Programming Languages</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">SQL</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3>Web Technologies</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">React.js</span>
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Express.js</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3>CS Fundamentals</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">DSA</span>
+              <span class="skill-tag">OOP</span>
+              <span class="skill-tag">OS</span>
+              <span class="skill-tag">DBMS</span>
+              <span class="skill-tag">Computer Networks</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3>Tools & Others</h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">IntelliJ</span>
+              <span class="skill-tag">JWT</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <h2><i class="fas fa-laptop-code"></i> Featured Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <h3>TripWise – Full Stack Travel Planner</h3>
+            <p>Built a comprehensive travel recommendation web application with user authentication, trip planning features, and personalized suggestions. Implemented secure REST APIs and responsive design.</p>
+            <div class="tech-stack">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">JWT</span>
+              <span class="tech-tag">REST APIs</span>
+              <span class="tech-tag">MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+          
+          <div class="project-card">
+            <h3>DocScribe – Health Records App</h3>
+            <p>Engineered a secure full-stack application for managing digital health records with advanced security features, user authentication, and comprehensive CRUD operations.</p>
+            <div class="tech-stack">
+              <span class="tech-tag">MERN Stack</span>
+              <span class="tech-tag">JWT</span>
+              <span class="tech-tag">REST APIs</span>
+              <span class="tech-tag">Security</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+          
+          <div class="project-card">
+            <h3>Hospital Information Management System</h3>
+            <p>Developed a comprehensive database-driven system to streamline hospital operations including patient records, doctor schedules, and billing processes, significantly improving administrative efficiency.</p>
+            <div class="tech-stack">
+              <span class="tech-tag">SQL</span>
+              <span class="tech-tag">Database Design</span>
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">System Architecture</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <h2><i class="fas fa-briefcase"></i> Professional Experience</h2>
+        <div class="timeline-item">
+          <h3>Intern Software Developer</h3>
+          <div class="company">Kalari Infotech Pvt. Ltd.</div>
+          <div class="duration">June 2025 – July 2025</div>
+          <p>Worked on software development tasks involving HTML, CSS, JavaScript, SQL, Java, and Python. Participated in team meetings, design discussions, and workshops. Gained hands-on experience with tools like Git, GitHub, VS Code, IntelliJ, Figma, and Canva. Contributed to the development of a Hospital Management Information System and an E-commerce web application, assisting in both frontend and backend implementations.</p>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+        <div class="timeline-item">
+          <h3>BTech in Computer Science Engineering</h3>
+          <div class="company">Ajay Kumar Garg Engineering College</div>
+          <div class="duration">SGPA: 7.7</div>
+          <p>Comprehensive study of computer science fundamentals including data structures, algorithms, software engineering, and system design.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Higher Secondary Education</h3>
+          <div class="company">Khaitan Public School</div>
+          <div class="duration">Percentage: 95.6%</div>
+          <p>Excelled in mathematics and science subjects, laying strong foundation for engineering studies.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>High School</h3>
+          <div class="company">St Thomas Public School</div>
+          <div class="duration">Percentage: 93%</div>
+          <p>Achieved outstanding academic performance with focus on STEM subjects.</p>
+        </div>
+      </section>
+
+      <section id="certifications" class="section">
+        <h2><i class="fas fa-certificate"></i> Certifications & Achievements</h2>
+        <div class="cert-grid">
+          <div class="cert-card">
+            <i class="fas fa-code"></i>
+            <h4>DSA 3.0 (C++ & Java)</h4>
+            <p>LearnYard, May 2025</p>
+          </div>
+          <div class="cert-card">
+            <i class="fas fa-globe"></i>
+            <h4>Web Development Bootcamp</h4>
+            <p>Udemy</p>
+          </div>
+          <div class="cert-card">
+            <i class="fab fa-python"></i>
+            <h4>Python Concurrent Programming</h4>
+            <p>Infosys Springboard, April 2025</p>
+          </div>
+          <div class="cert-card">
+            <i class="fas fa-shield-alt"></i>
+            <h4>Introduction to Cyber Security</h4>
+            <p>Infosys Springboard, April 2025</p>
+          </div>
+          <div class="cert-card">
+            <i class="fas fa-trophy"></i>
+            <h4>Problem Solving Achievement</h4>
+            <p>300+ LeetCode Problems Solved</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2><i class="fas fa-envelope"></i> Get In Touch</h2>
+        <div class="contact-info">
+          <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <h4>Email</h4>
+            <a href="mailto:harshitasindhu5120@gmail.com">harshitasindhu5120@gmail.com</a>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-phone"></i>
+            <h4>Phone</h4>
+            <a href="tel:+918595211180">+91 8595211180</a>
+          </div>
+          <div class="contact-card">
+            <i class="fab fa-linkedin"></i>
+            <h4>LinkedIn</h4>
+            <a href="https://linkedin.com/in/harshita-sindhu-a90069360" target="_blank">Connect with me</a>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-code"></i>
+            <h4>LeetCode</h4>
+            <a href="https://leetcode.com/u/harshitasindhu" target="_blank">View Profile</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Harshita Sindhu. Crafted with <i class="fas fa-heart"></i> and passion for technology.</p>
+    </footer>
+    
+    <button class="back-to-top" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <script>
+    // Intersection Observer for scroll animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    // Observe all sections
+    document.querySelectorAll('.section').forEach(section => {
+      observer.observe(section);
+    });
+
+    // Back to top button functionality
+    const backToTopBtn = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.add('visible');
+      } else {
+        backToTopBtn.classList.remove('visible');
+      }
+    });
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Add typing effect to the main title
+    const title = document.querySelector('h1');
+    const titleText = title.textContent;
+    title.textContent = '';
+    let i = 0;
+    
+    function typeTitle() {
+      if (i < titleText.length) {
+        title.textContent += titleText.charAt(i);
+        i++;
+        setTimeout(typeTitle, 100);
+      }
+    }
+    
+    // Start typing effect after page load
+    window.addEventListener('load', () => {
+      setTimeout(typeTitle, 1000);
+    });
+
+    // Add hover effects to skill tags
+    document.querySelectorAll('.skill-tag').forEach(tag => {
+      tag.addEventListener('mouseenter', function() {
+        this.style.transform = 'scale(1.05) rotate(2deg)';
+      });
+      
+      tag.addEventListener('mouseleave', function() {
+        this.style.transform = 'scale(1) rotate(0deg)';
+      });
+    });
+
+    // Add click effect to project cards
+    document.querySelectorAll('.project-card').forEach(card => {
+      card.addEventListener('click', function() {
+        this.style.transform = 'scale(0.98)';
+        setTimeout(() => {
+          this.style.transform = '';
+        }, 150);
+      });
+    });
+  </script>
+</body>
+</html>
+```
